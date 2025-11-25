@@ -23,11 +23,11 @@
 
 body {
     font-family: "Roboto";
-    /*background-image: url("/images/bg-main.jpg");*/
+    background-image: url("/images/tradeff-bg.webp");
     background-position: center;
-    background-size: cover;
-    backdrop-filter: blur(3px);
-    -webkit-backdrop-filter: blur(3px);
+    background-size: contain;
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(1px);
 }
 
 h1 {
